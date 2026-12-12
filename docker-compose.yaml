@@ -1,7 +1,7 @@
 version: '3.7'
 services:
     postgres:
-        image: postgres:10.5
+        image: postgres:10.21
         restart: always
         environment:
           - POSTGRES_USER=cloudfier
